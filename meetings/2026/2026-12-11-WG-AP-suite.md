@@ -12,6 +12,7 @@ Meeting held 10:00 Eastern Daylight Time (15:00 UTC)
  - Ryan Barrett snarfed.org
  - a <trwnh.com> (they/them, scribing)
  - Renaud Chaput
+ - bumblefudge.com ( https://identity.foundation/ , DID Methods WG)
 
 ## Agenda
 
